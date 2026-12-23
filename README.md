@@ -9,3 +9,9 @@ Before preparing an InfoSec cinema session you need to make sure that your activ
 ## Contributing to InfoSec Cinema
 
 Contributing to the InfoSec Cinema database is very easy. Just clone the repo, add (or update) as many films as you want and create a pull request. If you want to add a new movie you will have to also add the name of the json file to the `movies/list.json` file.
+
+## License
+
+The InfoSec Cinema film guides, database and supporting materials in this repository are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). See the `LICENSE` file for the full text.
+
+If you use InfoSec Cinema, please cite: J. Blasco and E. A. Quaglia, "InfoSec Cinema: Using Films for Information Security Teaching", 2018 USENIX Workshop on Advances in Security Education (ASE 18).
