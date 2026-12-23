@@ -12,6 +12,8 @@ Contributing to the InfoSec Cinema database is very easy. Just clone the repo, a
 
 ## License
 
-The InfoSec Cinema film guides, database and supporting materials in this repository are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). See the `LICENSE` file for the full text.
+The original InfoSec Cinema material in this repository (the film guides and database in `movies/`, and the site's own code and content) is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). See the `LICENSE` file for the full text.
+
+Third-party components keep their own licenses and are not covered by this notice: Bootstrap (`css/bootstrap.min.css`, `js/bootstrap.min.js`), Popper (`js/popper.min.js`) and jQuery (`js/jquery-3.3.1.min.js`), all under the MIT license as stated in their file headers. Film titles, stills and other film material belong to their respective rights holders.
 
 If you use InfoSec Cinema, please cite: J. Blasco and E. A. Quaglia, "InfoSec Cinema: Using Films for Information Security Teaching", 2018 USENIX Workshop on Advances in Security Education (ASE 18).
